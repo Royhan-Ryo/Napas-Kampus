@@ -28,7 +28,7 @@ Stasiun pemantau udara resmi hanya mencakup wilayah kota secara luas, sehingga k
 
 Video terlalu besar untuk diunggah ke repositori, jadi disimpan di Google Drive:
 
-**[Tonton video demo](LINK_GOOGLE_DRIVE_DI_SINI)**
+**[Tonton video demo](https://drive.google.com/drive/folders/1rPykBrMmDJnPkQOt_Hx8y8tdf-J33YMB?usp=sharing)**
 
 ## Perangkat Keras
 
